@@ -1,0 +1,18 @@
+**/data/*
+*.pth
+__pycache__/
+.ipynb_checkpoints
+.DS_Store
+.vscode/
+.env
+logs/
+*.log
+*.ckpt
+**/checkpoints/*
+**.pkl
+**/checkpoints2/*
+**.zip
+**/Shoe vs Sandal vs Boot Dataset
+**/flower_data/
+**/train_outputs2/
+**/resized_frames
